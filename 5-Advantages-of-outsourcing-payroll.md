@@ -1,3 +1,5 @@
+# Business Growth Tips: How Outsourcing Payroll Can Help
+
 More and more businesses nowadays work with [payroll services providers](https://metrocorp.com.sg/services/payroll-hr-services/outsourced-hr-and-payroll-services/). While some companies still prefer to do it themselves, it is important to realize the many benefits of outsourcing payroll. Here is a quick guide to some of the reasons many businesses choose to outsource their payroll. 
 
 ## 1. It saves time
